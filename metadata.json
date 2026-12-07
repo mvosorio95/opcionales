@@ -1,0 +1,6 @@
+{
+  "name": "DirectorioRD Scraper Workbench",
+  "description": "Extractor y configurador del script en Python para los directorios públicos de constructoras y promotoras de ACOPROVI y Pro Consumidor en República Dominicana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
